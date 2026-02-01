@@ -1,0 +1,24 @@
+/* Shared Angular Material Theme */
+/* This file is imported by all applications to ensure consistent theming */
+
+/* Note: The prebuilt theme CSS is included via project.json styles array */
+/* This file contains only custom global styles */
+
+/* Optional: Material Icons */
+@import url('https://fonts.googleapis.com/icon?family=Material+Icons');
+
+/* Optional: Roboto Font */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap');
+
+/* Global Material Typography */
+html,
+body {
+    height: 100%;
+}
+
+body {
+    margin: 0;
+    font-family: Roboto, "Helvetica Neue", sans-serif;
+}
+
+/* Add your custom global styles below */

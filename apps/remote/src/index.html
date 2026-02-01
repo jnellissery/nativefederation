@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>remote</title>
+    <base href="/" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" type="image/x-icon" href="favicon.ico" />
+    
+    <!-- ES Module Shims for import map support -->
+    <script async src="https://ga.jspm.io/npm:es-module-shims@1.5.12/dist/es-module-shims.js"></script>
+    
+    <!-- Load the generated import map -->
+    <script type="importmap-shim">
+      {
+        "imports": {}
+      }
+    </script>
+    
+    <!-- Script to load the actual importmap.json -->
+    <script>
+      (async () => {
+        try {
+          const response = await fetch('./importmap.json');
+          const importmap = await response.json();
+          const script = document.createElement('script');
+          script.type = 'importmap-shim';
+          script.textContent = JSON.stringify(importmap);
+          document.head.appendChild(script);
+        } catch (error) {
+          console.error('Failed to load import map:', error);
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <app-remote-entry></app-remote-entry>
+  </body>
+</html>

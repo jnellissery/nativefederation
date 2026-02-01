@@ -1,0 +1,13 @@
+.pdf-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 1rem;
+  background-color: #f0f0f0;
+  border: 1px solid #ccc;
+}
+
+canvas {
+  border: 1px solid black;
+  direction: ltr;
+}
